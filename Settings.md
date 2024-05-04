@@ -1,10 +1,12 @@
+## .env file locations in Operations Systems:
+
 | System  | Location                                                           |
 | ------- | ------------------------------------------------------------------ |
 | Linux   | `home/<YOUR_USERNAME>/.config/Paimon/.env`                       |
 | MacOS   | `/Users/<YOUR_USERNAME>/Library/Application Support/Paimon/.env` |
 | Windows | `C:\Users\<YOUR_USERNAME>\AppData\Roaming\Paimon\.env`           |
 
-Environments of system
+## Environments of system
 
 | Name           | Description                                                    |
 | -------------- | -------------------------------------------------------------- |
