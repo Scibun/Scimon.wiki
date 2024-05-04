@@ -1,4 +1,7 @@
-To publish new Monlib (*`under in development`*) list
+> [!important]
+> This is feature is under development, then, that is not currently avaliable
+
+To publish new Monlib list
 
 ```shell
 paimon --file examples/paimon-example.txt --title "Example list" --privacy public --publish
