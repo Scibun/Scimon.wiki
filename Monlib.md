@@ -6,7 +6,7 @@ paimon --file examples/paimon-example.txt --title "Example list" --privacy publi
 
 Use `--options` flag for manage your settings
 
-* *api_listsopen-env*: Use `open-env` for open the .env file
+* *open-env*: Use `open-env` for open the .env file
 
   ```shell
   paimon --options open-env
