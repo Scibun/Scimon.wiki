@@ -1,3 +1,11 @@
+## Open .env file
+
+**To open .env file, simply use run:**
+
+```shell
+paimon --options open-env
+```
+
 ## .env file locations in Operations Systems:
 
 | System  | Location                                                           |
