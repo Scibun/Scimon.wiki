@@ -29,5 +29,5 @@ paimon -r paimon.txt --noignore
 To skipping all comments, simply use `--no-comments` flag
 
 ```shell
-paimon -r examples/paimon-example.txt --no-comments
+paimon -r paimon.txt --no-comments
 ```
