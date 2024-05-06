@@ -3,16 +3,16 @@
 **To download files with local list**
 
 ```shell
-paimon -r examples/paimon-example.txt
+paimon -r paimon.txt
 ```
 
 **To download files with remote list**
 
 ```shell
-paimon -r https://raw.githubusercontent.com/Ravenlib/Paimon/main/examples/paimon-example.txt
+paimon -r https://raw.githubusercontent.com/Ravenlib/Paimon/main/paimon.txt
 ```
 
-To download files at Monlib list
+To download files at Ravenlib list
 
 ```shell
 paimon -r @kremilly/title-example
@@ -23,7 +23,7 @@ paimon -r @kremilly/title-example
 To download files without skipping any, simply use the `--noignore` flag
 
 ```shell
-paimon -r examples/paimon-example.txt --noignore
+paimon -r paimon.txt --noignore
 ```
 
 To skipping all comments, simply use `--no-comments` flag
