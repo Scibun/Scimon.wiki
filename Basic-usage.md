@@ -20,10 +20,10 @@ paimon -r @kremilly/title-example
 
 ## Some flags for use on Download list
 
-To download files without skipping any, simply use the `--noignore` flag
+To download files without skipping any, simply use the `--no-ignore` flag
 
 ```shell
-paimon -r paimon.txt --noignore
+paimon -r paimon.txt --no-ignore
 ```
 
 To skipping all comments, simply use `--no-comments` flag
