@@ -21,6 +21,30 @@ The **RenderMarkdown** now offers support for this:
 * HTML tags
 * DocsSources (EXCLUSIVE)
 
+<details>
+  <summary>File formats listed as documents by DocsSources:</summary>
+  <ul>
+    <li>.pdf</li>
+    <li>.doc</li>
+    <li>.docx</li>
+    <li>.epub</li>
+    <li>.mobui</li>
+    <li>.rst</li>
+    <li>.yml</li>
+    <li>.yaml</li>
+    <li>.toml</li>
+    <li>.json</li>
+    <li>.7z</li>
+    <li>.zip</li>
+    <li>.rar</li>
+    <li>.tar</li>
+    <li>.tar.gz</li>
+    <li>.gz</li>
+    <li>.bin</li>
+    <li>.img</li>
+  </ul>
+</details>
+
 Third-party ibraries loaded on README file rendered:
 
 * [MathJax.js](https://www.mathjax.org/)
