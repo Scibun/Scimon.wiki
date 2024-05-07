@@ -21,5 +21,11 @@ The Markdown Render now offers support for this:
 * HTML tags
 * DocsSources (EXCLUSIVE)
 
+Third-party ibraries loaded on README file rendered:
+
+* MathJax.js
+* Mermaid.js
+* Prism.js (and some programming languages support)
+
 > [!note]
 > Markdown flags alerts (!note, !important, !error...) still not supported
