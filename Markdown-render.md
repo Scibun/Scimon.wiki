@@ -8,7 +8,8 @@ The Markdown Render now offers support for this:
 * Images
 * Tables
 * Blockquotes
-* Unodered List
+* Task list
+* Unordered List
 * Ordered List
 * Code inline
 * Code block
