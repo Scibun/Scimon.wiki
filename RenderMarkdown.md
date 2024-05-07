@@ -45,11 +45,14 @@ The **RenderMarkdown** now offers support for this:
   </ul>
 </details>
 
-Third-party ibraries loaded on README file rendered:
-
-* [MathJax.js](https://www.mathjax.org/)
-* [Mermaid.js](https://mermaid.js.org/)
-* [Prism.js](https://prismjs.com/) (and some programming languages support)
+<details>
+  <summary>Third-party libraries loaded on README file rendered:</summary>
+  <ul>
+    <li><a href="https://www.mathjax.org/">MathJax.js</a></li>
+    <li><a href="https://mermaid.js.org/">Mermaid.js</a></li>
+    <li><a href="https://prismjs.com/">Prism.js</a> (and support for some programming languages)</li>
+  </ul>
+</details>
 
 > [!note]
 > Markdown flags alerts (!note, !important, !error...) still not supported
