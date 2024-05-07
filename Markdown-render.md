@@ -16,3 +16,6 @@ The Markdown Render now offers support for this:
 * MathJax formulas
 * Mermaid diagrams
 * HTML tags
+
+> [!note]
+> Markdown flags alerts (!note, !important, !error...) still not supported 
