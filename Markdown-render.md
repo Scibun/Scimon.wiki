@@ -23,9 +23,9 @@ The Markdown Render now offers support for this:
 
 Third-party ibraries loaded on README file rendered:
 
-* MathJax.js
-* Mermaid.js
-* Prism.js (and some programming languages support)
+* [MathJax.js](https://www.mathjax.org/)
+* [Mermaid.js](https://mermaid.js.org/)
+* [Prism.js](https://prismjs.com/) (and some programming languages support)
 
 > [!note]
 > Markdown flags alerts (!note, !important, !error...) still not supported
