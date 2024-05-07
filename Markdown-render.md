@@ -13,4 +13,5 @@ The Markdown Render now offers support for this:
 * Ordered List
 * Code inline
 * Code block
+* MathJax formulas
 * HTML tags
