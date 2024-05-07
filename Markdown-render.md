@@ -4,7 +4,9 @@ The Markdown Render now offers support for this:
 * Links
 * Bold
 * Italic
+* Strikethrough
 * Images
+* Tables
 * Blockquotes
 * Unodered List
 * Ordered List
