@@ -12,7 +12,7 @@ The Markdown Render now offers support for this:
 * Unordered List
 * Ordered List
 * Code inline
-* Code block (wih syntax highlight)
+* Code block (with syntax highlight)
 * MathJax formulas
 * Mermaid diagrams
 * HTML tags
