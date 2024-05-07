@@ -14,4 +14,5 @@ The Markdown Render now offers support for this:
 * Code inline
 * Code block
 * MathJax formulas
+* Mermaid diagrams
 * HTML tags
