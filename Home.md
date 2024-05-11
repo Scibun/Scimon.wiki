@@ -9,6 +9,6 @@ Sources compatibles with the Paimon:
 
 Futures sources:
 
-* [ ] Sci-hub
+* [ ] Sci-Hub
 * [ ] Google Scholar
 * [ ] Onion network
