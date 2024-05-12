@@ -15,6 +15,13 @@ Paimon supports the following macros:
   This is a comment that is displayed with the debug !debug
   ```
 
+* *path*: This macro `!path` is solely used to specify the folder where files should be downloaded.
+
+  ```shell
+  output/ !path
+  ```
+* *readme*:  This macro is used when the list creator wants to write something about it. Its function is similar to the README in Git repositories. Everything between `!readme` and `!endreadme` should be written in markdown format so Paimon can render its content and save it to an HTML file.
+
 ## Comments
 
 The tool recognizes any non-blank lines without identifiable URLs as comments and, by default, these lines are neither processed nor displayed to the user.
