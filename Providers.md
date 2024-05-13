@@ -10,5 +10,9 @@ Providers compatibles with the Paimon:
 Futures providers:
 
 * [x] Sci-Hub
+* [ ] Dropbox
+* [ ] iCloud
+* [ ] Google Drive
+* [ ] OneDrive
 * [ ] Google Scholar
 * [ ] Onion network
