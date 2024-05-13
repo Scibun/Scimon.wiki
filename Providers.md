@@ -4,7 +4,7 @@ Providers compatibles with the Paimon:
 * [GitHub](https://github.com)
 * [Nasa](https://www.nasa.gov)
 * [SciELO](https://scielo.org)
-* [SciHub](https://sci-hub.se) (Experimental)
+* [Sci-Hub](https://sci-hub.se) (Experimental)
 * [Wikipedia](https://wikipedia.org)
 * [Wikisource](https://wikisource.org)
 
