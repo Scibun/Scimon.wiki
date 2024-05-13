@@ -6,6 +6,7 @@ Providers compatibles with the Paimon:
 * [SciELO](https://scielo.org)
 * [SciHub](https://sci-hub.se) (Experimental)
 * [Wikipedia](https://wikipedia.org)
+* [Wikisource](https://wikisource.org)
 
 Futures providers:
 
