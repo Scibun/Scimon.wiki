@@ -1,16 +1,10 @@
-Welcome to the Paimon wiki!
+See our Wiki pages:
 
-Providers compatibles with the Paimon:
-
-* [Arxiv.org](https://arxiv.org)
-* [GitHub](https://github.com)
-* [Nasa](https://www.nasa.gov)
-* [SciELO](https://scielo.org)
-* [SciHub](https://sci-hub.se) (Experimental)
-* [Wikipedia](https://wikipedia.org)
-
-Futures providers:
-
-* [x] Sci-Hub
-* [ ] Google Scholar
-* [ ] Onion network
+* [Build](https://github.com/Ravenlib/Paimon/wiki/Build)
+* [Basic usage](https://github.com/Ravenlib/Paimon/wiki/Basic-usage)
+* [Macros & Comments](https://github.com/Ravenlib/Paimon/wiki/Macros-&-Comments)
+* [Paimon.yml](https://github.com/Ravenlib/Paimon/wiki/Paimon.yml)
+* [Providers](https://github.com/Ravenlib/Paimon/wiki/Providers)
+* [RenderMarkdown](https://github.com/Ravenlib/Paimon/wiki/RenderMarkdown)
+* [Setting's](https://github.com/Ravenlib/Paimon/wiki/Settings)
+* [Scrape](https://github.com/Ravenlib/Paimon/wiki/Scrape)
