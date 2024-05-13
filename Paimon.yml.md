@@ -43,3 +43,11 @@ render_markdown:
     - 'https://cdnjs.cloudflare.com/ajax/libs/prism/9000.0.1/components/prism-go.min.js'
     - 'https://cdnjs.cloudflare.com/ajax/libs/prism/9000.0.1/components/prism-rust.min.js'
 ```
+
+Save this file in location:
+
+| System  | Location                                                           |
+| ------- | ------------------------------------------------------------------ |
+| Linux   | `home/<YOUR_USERNAME>/.config/Paimon/paimon.yml`                       |
+| MacOS   | `/Users/<YOUR_USERNAME>/Library/Application Support/Paimon/paimon.yml` |
+| Windows | `C:\Users\<YOUR_USERNAME>\AppData\Roaming\Paimon\paimon.yml`           |
