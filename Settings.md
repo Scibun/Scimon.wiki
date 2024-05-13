@@ -26,7 +26,4 @@ paimon --options open-env
 
 | Name           | Description                                                    |
 | -------------- | -------------------------------------------------------------- |
-| SMTP_SERVER    | Your SMTP server address                                       |
-| SMTP_USERNAME  | Your username of SMTP server                                   |
-| SMTP_PASSWORD  | Your password of SMTP server                                   |
-| MONLIB_API_KEY | Your API key for access Monlib (*`Under in development`*) |
+| RAVENLIB_API_KEY | Your API key for access Ravenib (*`Under in development`*) |
