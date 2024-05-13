@@ -17,3 +17,4 @@ Futures providers:
 * [ ] OneDrive
 * [ ] Google Academic
 * [ ] Onion network
+* [ ] Amazon S3
