@@ -1,5 +1,5 @@
 > [!important]
-> ***Never modify the file templates/render.html***
+> ***Never modify the file static/templates/render.html***
 
 The **RenderMarkdown** now offers support for this:
 
