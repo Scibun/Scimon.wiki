@@ -15,5 +15,5 @@ Futures providers:
 * [ ] iCloud
 * [ ] Google Drive
 * [ ] OneDrive
-* [ ] Google Scholar
+* [ ] Google Academic
 * [ ] Onion network
