@@ -7,14 +7,3 @@ Providers compatibles with the Paimon:
 * [Sci-Hub](https://sci-hub.se) (Experimental)
 * [Wikipedia](https://wikipedia.org)
 * [Wikisource](https://wikisource.org)
-
-Futures providers:
-
-* [x] Sci-Hub
-* [ ] Dropbox
-* [ ] iCloud
-* [ ] Google Drive
-* [ ] OneDrive
-* [ ] Google Academic
-* [ ] Onion network
-* [ ] Amazon S3
