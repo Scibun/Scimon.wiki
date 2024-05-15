@@ -3,9 +3,7 @@ This file is used to configure the tool. Please use this default version in case
 ```yaml
 general:
   mode: 'standard' # String (valid values: 'standard' and 'demon'; default: 'standard')
-
-security:
-  download_only_with_https: false # Boolean (valid values: 'ture' or 'false'; default: 'false')
+  default_text_editor: 'notepad.exe' # String (default: 'notepad.exe')
 
 render_markdown:
   output_path: '{app_path}' # String (default: '{app_path}')
