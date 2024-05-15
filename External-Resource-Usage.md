@@ -17,8 +17,8 @@ These domains are commonly used for accessing scientific papers.
 This API provides additional functionality or data support for the library.
 
 **Wikipedia and Wikisource:**
-- [en.wikipedia.org](https://en.wikipedia.org)
-- [en.wikisource.org](https://en.wikisource.org)
+- [wikipedia.org](https://wikipedia.org)
+- [wikisource.org](https://wikisource.org)
 
 These sources may be used for retrieving supplementary information or data relevant to the library's operations.
 
