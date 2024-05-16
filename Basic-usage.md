@@ -12,11 +12,13 @@ paimon -r paimon.txt
 paimon -r https://raw.githubusercontent.com/Ravenlib/Paimon/main/paimon.txt
 ```
 
+<!--
 To download files at Ravenlib list
 
 ```shell
 paimon -r @kremilly/title-example
 ```
+-->
 
 ## Some flags for use on Download list
 
