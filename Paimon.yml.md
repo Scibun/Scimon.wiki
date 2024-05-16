@@ -2,7 +2,6 @@ This file is used to configure the tool. Please use this default version in case
 
 ```yaml
 general:
-  mode: 'standard' # String (valid values: 'standard' and 'demon'; default: 'standard')
   default_text_editor: 'notepad.exe' # String (default: 'notepad.exe')
 
 render_markdown:
