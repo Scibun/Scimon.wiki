@@ -19,7 +19,7 @@ The **RenderMarkdown** now offers support for this:
 * MathJax formulas
 * Mermaid diagrams
 * HTML tags
-* QRCode generator (EXCLUSIVE)
+* QRCode (EXCLUSIVE)
 * [Gist](https://gist.github.com) Embed (EXCLUSIVE)
 * DocsSources (EXCLUSIVE)
 
