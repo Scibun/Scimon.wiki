@@ -20,6 +20,7 @@ The **RenderMarkdown** now offers support for this:
 * Mermaid diagrams
 * HTML tags
 * QRCode generator (EXCLUSIVE)
+* [Gist](https://gist.github.com) Embed (EXCLUSIVE)
 * DocsSources (EXCLUSIVE)
 
 <details>
