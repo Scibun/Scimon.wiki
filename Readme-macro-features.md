@@ -36,7 +36,7 @@ The **RenderMarkdown** engine now offers support for this:
 * [Gist Embed](#gist)
 * DocsSources
 
-[**Learn more**](#how-to-use-extras-features) about how to use Extras features
+> [***Learn more***](#how-to-use-extras-features) about how to use Extras features
 
 <details>
   <summary>File formats listed as documents by DocsSources:</summary>
