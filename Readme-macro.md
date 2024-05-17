@@ -71,7 +71,7 @@ The [**RenderMarkdown**](https://github.com/Ravenlib/Paimon/blob/main/src/render
 > Markdown flags alerts (!note, !important, !error...) still not supported
 
 > [!important]
-> ***Never modify the file static/templates/render.html***
+> ***Never modify*** the file `static/templates/render.html`
 
 ## How to use Extras features
 
