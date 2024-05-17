@@ -63,6 +63,9 @@ The [**RenderMarkdown**](https://github.com/Ravenlib/Paimon/blob/main/src/render
   </ul>
 </details>
 
+> [!note]
+> Markdown flags alerts (!note, !important, !error...) still not supported
+
 ## How to use Extras features
 
 * QRCode
@@ -86,6 +89,3 @@ To added a Gist embed, you need this:
 
 > [!note]
 > The parameter `data` receives the link of your Gist
-
-> [!note]
-> Markdown flags alerts (!note, !important, !error...) still not supported
