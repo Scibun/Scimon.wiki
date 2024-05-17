@@ -2,9 +2,6 @@
 
 This macro is used when the list creator wants to write something about it. Its function is similar to the README in Git repositories. Everything between !readme and !endreadme should be written in markdown format so Paimon can render its content and save it to an HTML file.
 
-> [!important]
-> ***Never modify the file static/templates/render.html***
-
 ## RenderMarkdown Engine
 
 The [**RenderMarkdown**](https://github.com/Ravenlib/Paimon/blob/main/src/render/render_markdown.rs) engine now offers support for this:
@@ -72,6 +69,9 @@ The [**RenderMarkdown**](https://github.com/Ravenlib/Paimon/blob/main/src/render
 
 > [!note]
 > Markdown flags alerts (!note, !important, !error...) still not supported
+
+> [!important]
+> ***Never modify the file static/templates/render.html***
 
 ## How to use Extras features
 
