@@ -75,7 +75,7 @@ The **RenderMarkdown** engine now offers support for this:
 > Markdown flags alerts (!note, !important, !error...) still not supported
 
 > [!important]
-> ***Never modify*** the file `static/templates/render.html`
+> ***Never modify*** the files inside `static/` folder
 
 ## How to use Extras features
 
