@@ -28,7 +28,7 @@ The [**RenderMarkdown**](https://github.com/Ravenlib/Paimon/blob/main/src/render
 * [Gist](https://gist.github.com) Embed
 * DocsSources
 
-[**Learn more**](#how-to-use-extras-features) about how to use Extra features
+[**Learn more**](#how-to-use-extras-features) about how to use Extras features
 
 <details>
   <summary>File formats listed as documents by DocsSources:</summary>
