@@ -19,9 +19,12 @@ The [**RenderMarkdown**](https://github.com/Ravenlib/Paimon/blob/main/src/render
 * MathJax formulas
 * Mermaid diagrams
 * HTML tags
-* QRCode (EXCLUSIVE)
-* [Gist](https://gist.github.com) Embed (EXCLUSIVE)
-* DocsSources (EXCLUSIVE)
+
+Extras (only on Paimon): 
+
+* QRCode
+* [Gist](https://gist.github.com) Embed
+* DocsSources
 
 <details>
   <summary>File formats listed as documents by DocsSources:</summary>
