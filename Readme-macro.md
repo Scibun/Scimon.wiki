@@ -1,5 +1,3 @@
-## Getting started
-
 This macro is used when the list creator wants to write something about it. Its function is similar to the README in Git repositories. Everything between !readme and !endreadme should be written in markdown format so Paimon can render its content and save it to an HTML file.
 
 ## RenderMarkdown Engine
@@ -75,7 +73,7 @@ The [**RenderMarkdown**](https://github.com/Ravenlib/Paimon/blob/main/src/render
 
 ## How to use Extras features
 
-#### QRCode
+### QRCode
 
 To generate a QR Code, you need this:
 
@@ -86,7 +84,7 @@ To generate a QR Code, you need this:
 > [!note]
 > The parameter `data` receives your link; and the parameter `size` receives the size of image
 
-#### Gist
+### Gist
 
 To added a Gist embed, you need this:
 
