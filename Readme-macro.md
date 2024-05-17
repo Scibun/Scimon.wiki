@@ -2,7 +2,7 @@ This macro is used when the list creator wants to write something about it. Its 
 
 ## RenderMarkdown Engine
 
-The [**RenderMarkdown**](https://github.com/Ravenlib/Paimon/blob/main/src/render/render_markdown.rs) engine now offers support for this:
+The **RenderMarkdown** engine now offers support for this:
 
 > [!note]
 > The code file that renders the `!readme` macro. You can find the source code [here](https://github.com/Ravenlib/Paimon/blob/main/src/render/render_markdown.rs).
