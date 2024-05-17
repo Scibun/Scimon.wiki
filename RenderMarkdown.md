@@ -20,7 +20,7 @@ The [**RenderMarkdown**](https://github.com/Ravenlib/Paimon/blob/main/src/render
 * Mermaid diagrams
 * HTML tags
 
-Extras (only on Paimon): 
+[**Extras**](https://github.com/Ravenlib/Paimon/blob/main/src/render/render_extras.rs) (only on Paimon): 
 
 * QRCode
 * [Gist](https://gist.github.com) Embed
