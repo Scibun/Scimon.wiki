@@ -3,12 +3,12 @@ This macro is used when the list creator wants to write something about it. Its 
 > [!important]
 > `README.html` output files can be accessed through a directory located in different locations depending on the operating system. Click [here](#standard-directory-where-readmehtml-files-are-generated) to find the directory location for your specific operating system.
 
-## RenderMarkdown Engine
+## PrimeDown Engine
 
-The **RenderMarkdown** engine now offers support for this:
+The **PrimeDown** engine now offers support for this:
 
 > [!note]
-> The code file that renders the `!readme` macro. You can find the source code [here](https://github.com/Ravenlib/Paimon/blob/main/src/render/render_markdown.rs).
+> The code file that renders the `!readme` macro. You can find the source code [here](https://github.com/Ravenlib/Paimon/blob/main/src/prime_down/pd_core.rs).
 
 * Headers (h1, h2, h3, h4, h5, h6)
 * Links
