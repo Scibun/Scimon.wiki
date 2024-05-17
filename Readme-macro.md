@@ -1,9 +1,16 @@
-## Introduction
+## Getting started
+
+This macro is used when the list creator wants to write something about it. Its function is similar to the README in Git repositories. Everything between !readme and !endreadme should be written in markdown format so Paimon can render its content and save it to an HTML file.
 
 > [!important]
 > ***Never modify the file static/templates/render.html***
 
+## RenderMarkdown Engine
+
 The [**RenderMarkdown**](https://github.com/Ravenlib/Paimon/blob/main/src/render/render_markdown.rs) engine now offers support for this:
+
+> [!note]
+> The code file that renders the `!readme` macro can also read the readme file itself. You can find the source code [here](https://github.com/Ravenlib/Paimon/blob/main/src/render/render_markdown.rs).
 
 * Headers (h1, h2, h3, h4, h5, h6)
 * Links
