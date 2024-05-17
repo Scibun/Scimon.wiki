@@ -1,4 +1,4 @@
-This macro is used when the list creator wants to write something about it. Its function is similar to the README in Git repositories. Everything between `!readme` and `!endreadme` should be written in markdown format so Paimon can render its content and save it to an HTML file.
+This macro is used when the list creator wants to write something about it. Its function is similar to the README in Git repositories. Everything between `!readme` and `!end_readme` should be written in markdown format so Paimon can render its content and save it to an HTML file.
 
 ## RenderMarkdown Engine
 
