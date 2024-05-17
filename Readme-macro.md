@@ -97,3 +97,11 @@ To added a Gist embed, you need this:
 
 > [!note]
 > The parameter `data` receives the link of your Gist
+
+## Standard directory where README.html files are generated
+
+| System  | Location                                                           |
+| ------- | ------------------------------------------------------------------ |
+| Linux   | `home/<YOUR_USERNAME>/.config/Paimon/readme`                       |
+| MacOS   | `/Users/<YOUR_USERNAME>/Library/Application Support/Paimon/readme` |
+| Windows | `C:\Users\<YOUR_USERNAME>\AppData\Roaming\Paimon\readme`           |
