@@ -1,3 +1,5 @@
+## Introduction
+
 > [!important]
 > ***Never modify the file static/templates/render.html***
 
