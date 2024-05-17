@@ -10,7 +10,7 @@ This macro is used when the list creator wants to write something about it. Its 
 The [**RenderMarkdown**](https://github.com/Ravenlib/Paimon/blob/main/src/render/render_markdown.rs) engine now offers support for this:
 
 > [!note]
-> The code file that renders the `!readme` macro can also read the readme file itself. You can find the source code [here](https://github.com/Ravenlib/Paimon/blob/main/src/render/render_markdown.rs).
+> The code file that renders the `!readme` macro. You can find the source code [here](https://github.com/Ravenlib/Paimon/blob/main/src/render/render_markdown.rs).
 
 * Headers (h1, h2, h3, h4, h5, h6)
 * Links
