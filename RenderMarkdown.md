@@ -59,5 +59,9 @@ The [**RenderMarkdown**](https://github.com/Ravenlib/Paimon/blob/main/src/render
   </ul>
 </details>
 
+## Macros for use Extra features
+
+Soon...
+
 > [!note]
 > Markdown flags alerts (!note, !important, !error...) still not supported
