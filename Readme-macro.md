@@ -68,7 +68,7 @@ The [**RenderMarkdown**](https://github.com/Ravenlib/Paimon/blob/main/src/render
 
 ## How to use Extras features
 
-###### QRCode
+#### QRCode
 
 To generate a QR Code, you need this:
 
@@ -79,7 +79,7 @@ To generate a QR Code, you need this:
 > [!note]
 > The parameter `data` receives your link; and the parameter `size` receives the size of image
 
-###### GitHub Gist
+#### GitHub Gist
 
 To added a Gist embed, you need this:
 
