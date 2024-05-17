@@ -30,7 +30,7 @@ The **PrimeDown** engine now offers support for this:
 ### Extras features
 
 > [!note]
-> The code responsible for the macro's extra functionalities. You can find the source code [here](https://github.com/Ravenlib/Paimon/blob/main/src/render/render_extras.rs).
+> The code responsible for the macro's extra functionalities. You can find the source code [here](https://github.com/Ravenlib/Paimon/blob/main/src/prime_down/pd_extras.rs).
 
 * [QRCode](#qrcode)
 * [Gist Embed](#gist)
