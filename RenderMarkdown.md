@@ -63,9 +63,29 @@ The [**RenderMarkdown**](https://github.com/Ravenlib/Paimon/blob/main/src/render
   </ul>
 </details>
 
-## How to use Extra features
+## How to use Extras features
 
-Soon...
+* QRCode
+
+To generate a QR Code, you need this:
+
+```markdown
+[!paimon qrcode data="https://www.example.com", size=300]
+```
+
+> [!note]
+> The parameter `data` receives your link; and the parameter `size` receives the size of image
+
+* GitHub Gist
+
+To added a Gist embed, you need this:
+
+```markdown
+[!paimon gist data="https://gist.github.com/kremilly/62ffe4841571d13bdbf099fd24264431"]
+```
+
+> [!note]
+> The parameter `data` receives the link of your Gist
 
 > [!note]
 > Markdown flags alerts (!note, !important, !error...) still not supported
