@@ -24,7 +24,10 @@ The [**RenderMarkdown**](https://github.com/Ravenlib/Paimon/blob/main/src/render
 * Mermaid diagrams
 * HTML tags
 
-[**Extras**](https://github.com/Ravenlib/Paimon/blob/main/src/render/render_extras.rs) (only on Paimon): 
+#### Extras features
+
+> [!note]
+> The code responsible for the macro's extra functionalities. You can find the source code [here](https://github.com/Ravenlib/Paimon/blob/main/src/render/render_extras.rs).
 
 * [QRCode](#qrcode)
 * [Gist Embed](#gist)
