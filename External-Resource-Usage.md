@@ -23,6 +23,4 @@ This API provides additional functionality or data support for the library.
 **Pastebin:**
 - [pastebin.com](https://pastebin.com)
 
-This domain is necessary to download the configuration files
-
-These sources may be used for retrieving supplementary information or data relevant to the library's operations.
+This domain is necessary to download the configuration files.
