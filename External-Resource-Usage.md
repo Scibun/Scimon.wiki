@@ -26,5 +26,3 @@ This API provides additional functionality or data support for the library.
 This domain is necessary to download the configuration files
 
 These sources may be used for retrieving supplementary information or data relevant to the library's operations.
-
-Please note that accessing external resources may be subject to their respective terms of service and usage policies.
