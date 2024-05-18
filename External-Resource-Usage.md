@@ -20,6 +20,12 @@ This API provides additional functionality or data support for the library.
 - [wikipedia.org](https://wikipedia.org)
 - [wikisource.org](https://wikisource.org)
 
+Aqui está a frase corrigida:
+
+This domain is necessary to download the configuration files:
+
+- [patebin.com](https://pastebin.com)
+
 These sources may be used for retrieving supplementary information or data relevant to the library's operations.
 
 Please note that accessing external resources may be subject to their respective terms of service and usage policies.
