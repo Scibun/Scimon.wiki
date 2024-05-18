@@ -35,6 +35,7 @@ The **PrimeDown** engine now offers support for this:
 * [QRCode](#qrcode)
 * [Gist Embed](#gist)
 * DocsSources
+* Citations (Referencies)
 
 > [***Learn more***](#how-to-use-extras-features) about how to use Extras features
 
