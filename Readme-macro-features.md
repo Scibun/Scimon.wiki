@@ -36,6 +36,7 @@ The **PrimeDown** engine now offers support for this:
 * [Gist Embed](#gist)
 * DocsSources
 * Citations (Referencies)
+* Licenses Detect
 
 > [***Learn more***](#how-to-use-extras-features) about how to use Extras features
 
