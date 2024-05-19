@@ -74,7 +74,7 @@ The **PrimeDown** engine now offers support for this:
 </details>
 
 > [!note]
-> Markdown flags alerts (!note, !important, !error...) still not supported
+> Markdown flags alerts (!note, !important, !warning...) still not supported
 
 > [!important]
 > ***Never modify*** the files inside `static/` folder
