@@ -34,3 +34,8 @@ To skipping all comments, simply use `--no-comments` flag
 paimon -r paimon.txt --no-comments
 ```
 
+To skipping readme file render, simply use `--no-readme` flag
+
+```shell
+paimon -r paimon.txt --no-readme
+```
