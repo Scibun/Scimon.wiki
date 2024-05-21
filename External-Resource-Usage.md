@@ -1,16 +1,5 @@
 This library accesses the following external resources:
 
-**Sci-Hub Domains:**
-- [sci-hub.se](https://sci-hub.se)
-- [sci-hub.ee](https://sci-hub.ee)
-- [sci.bban.top](https://sci.bban.top)
-- [sci-hub.now.sh](https://sci-hub.now.sh)
-- [sci-hub.41610.org](https://sci-hub.41610.org)
-- [sci-hub.vercel.app](https://sci-hub.vercel.app)
-- [sci-hub.scrongyao.com](https://sci-hub.scrongyao.com)
-
-These domains are commonly used for accessing scientific papers.
-
 **Kremilly API:**
 - [api.kremilly.com](https://api.kremilly.com)
 
