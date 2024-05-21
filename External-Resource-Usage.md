@@ -9,6 +9,8 @@ This API provides additional functionality or data support for the library.
 - [wikipedia.org](https://wikipedia.org)
 - [wikisource.org](https://wikisource.org)
 
+This domain provides download of wiki pages and documents.
+
 **Pastebin:**
 - [pastebin.com](https://pastebin.com)
 
