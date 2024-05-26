@@ -9,6 +9,10 @@ See our Wiki pages:
 * [Scrape](https://github.com/Ravenlib/Paimon/wiki/Scrape)
 * [Setting's](https://github.com/Ravenlib/Paimon/wiki/Settings)
 
+Internal:
+
+* [PrimeDown Engine](https://github.com/Ravenlib/Paimon/wiki/PrimeDown-Engine)
+
 Transparency:
 
 * [External Resource Usage](https://github.com/Ravenlib/Paimon/wiki/External-Resource-Usage)
