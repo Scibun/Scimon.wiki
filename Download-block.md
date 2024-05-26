@@ -17,3 +17,9 @@ downloads {
 ```
 path="path/to/folder"
 ```
+
+* _**ignore**_: When utilizing the `!ignore` macro, a user can specify certain URLs that they wish to bypass during the operation. For instance, if a software tool is tasked with scanning a list of URLs for updates or changes, by adding a specific URL next to the `!ignore` directive, that URL will be omitted from the scanning process.
+
+```
+https://example.com/file1.pdf !ignore
+```
