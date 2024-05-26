@@ -1,17 +1,28 @@
 See our Wiki pages:
 
-* [Basic usage](https://github.com/Ravenlib/Paimon/wiki/Basic-usage)
+Build:
+
 * [Build](https://github.com/Ravenlib/Paimon/wiki/Build)
+
+Getting Started:
+
+* [Basic usage](https://github.com/Ravenlib/Paimon/wiki/Basic-usage)
+
+Syntax:
+
 * [Download block](https://github.com/Ravenlib/Paimon/wiki/Download-block)
 * [Macros & Comments](https://github.com/Ravenlib/Paimon/wiki/Macros-&-Comments)
+
+Addons:
+
+* [Providers](https://github.com/Ravenlib/Paimon/wiki/Providers)
 * [Scrape](https://github.com/Ravenlib/Paimon/wiki/Scrape)
-* [Setting's](https://github.com/Ravenlib/Paimon/wiki/Settings)
 
 Internal:
 
 * [Paimon.yml](https://github.com/Ravenlib/Paimon/wiki/Paimon.yml)
 * [PrimeDown Engine](https://github.com/Ravenlib/Paimon/wiki/PrimeDown-Engine)
-* [Providers](https://github.com/Ravenlib/Paimon/wiki/Providers)
+* [Setting's](https://github.com/Ravenlib/Paimon/wiki/Settings)
 
 Transparency:
 
