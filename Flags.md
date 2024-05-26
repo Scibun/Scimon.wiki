@@ -1,6 +1,4 @@
-# Paimon
-
-Paimon is a command-line tool for managing PDFs. Here are the available options:
+Paimon is a command-line tool for downloading PDFs. Here are the available options:
 
 ## Usage
 
