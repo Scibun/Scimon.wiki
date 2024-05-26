@@ -3,9 +3,9 @@ PrimeDown is a markdown rendering engine that injects JavaScript plugins into th
 > [!important]
 > `README.html` output files can be accessed through a directory located in different locations depending on the operating system. Click [here](#standard-directory-where-readmehtml-files-are-generated) to find the directory location for your specific operating system.
 
-## PrimeDown Engine
+## Features
 
-The **PrimeDown** engine now offers support for this:
+The **PrimeDown** now offers support for this:
 
 > [!note]
 > The code file that renders the `readme{}` block. You can find the source code [here](https://github.com/Ravenlib/Paimon/blob/main/src/syntax/readme_block.rs#L26).
