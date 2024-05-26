@@ -22,5 +22,3 @@ paimon.exe [OPTIONS]
 - `--options <OPTIONS>`: Sets your Paimon settings.
 - `-h, --help`: Prints help.
 - `-V, --version`: Prints version.
-
-Please refer to the documentation for more details on each option.
