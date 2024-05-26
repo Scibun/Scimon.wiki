@@ -7,6 +7,7 @@ Build:
 Getting Started:
 
 * [Basic usage](https://github.com/Ravenlib/Paimon/wiki/Basic-usage)
+* [Flags](https://github.com/Ravenlib/Paimon/wiki/Flags)
 
 Syntax:
 
