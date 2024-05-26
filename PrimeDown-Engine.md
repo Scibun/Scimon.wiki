@@ -1,4 +1,4 @@
-This macro is used when the list creator wants to write something about it. Its function is similar to the README in Git repositories. Everything between `!readme` and `!end_readme` should be written in markdown format so **Paimon** can render its content and save it to an HTML file.
+This block is used when the list creator wants to write something about it. Its function is similar to the README in Git repositories. Everything between `readme{}` should be written in markdown format so **Paimon** can render its content and save it to an HTML file.
 
 > [!important]
 > `README.html` output files can be accessed through a directory located in different locations depending on the operating system. Click [here](#standard-directory-where-readmehtml-files-are-generated) to find the directory location for your specific operating system.
