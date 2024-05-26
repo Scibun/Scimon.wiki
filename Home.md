@@ -12,6 +12,7 @@ Syntax:
 
 * [Download block](https://github.com/Ravenlib/Paimon/wiki/Download-block)
 * [Macros & Comments](https://github.com/Ravenlib/Paimon/wiki/Macros-&-Comments)
+* [Readme block](https://github.com/Ravenlib/Paimon/wiki/Readme-block)
 
 Addons:
 
