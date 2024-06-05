@@ -2,7 +2,7 @@ This file is used to configure the tool. Please use this default version in case
 
 ```yaml
 general:
-  default_text_editor: 'notepad.exe' # String (default: 'notepad.exe')
+  default_text_editor: 'notepad' # String (default: 'notepad')
 
 ui:
   show_header: true # Boolean (valid values: 'true' or 'false'; default: 'true')
@@ -10,7 +10,7 @@ ui:
 render_markdown:
   output_path: '{app_path}' # String (default: '{app_path}')
   overwrite: true # Boolean (valid values: 'true' or 'false'; default: 'true')
-  mode: 'paimon' # String (valid values: 'paimon' and 'pure'; default: 'paimon')
+  mode: 'scibun' # String (valid values: 'scibun' and 'pure'; default: 'scibun')
   minify_html: true # Boolean (valid values: 'true' or 'false'; default: 'true')
   minify_extra_plugins: true # Boolean (valid values: 'true' or 'false'; default: 'true')
 
