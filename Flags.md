@@ -3,7 +3,7 @@ Paimon is a command-line tool for downloading PDFs. Here are the available optio
 ## Usage
 
 ```bash
-paimon.exe [OPTIONS]
+monset [OPTIONS]
 ```
 
 ## Options
