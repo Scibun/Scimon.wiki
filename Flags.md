@@ -1,9 +1,9 @@
-Monset is a command-line tool for downloading PDFs. Here are the available options:
+Scimon is a command-line tool for downloading PDFs. Here are the available options:
 
 ## Usage
 
 ```bash
-monset [OPTIONS]
+scimon [OPTIONS]
 ```
 
 ## Options
