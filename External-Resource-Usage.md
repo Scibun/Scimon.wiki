@@ -1,8 +1,7 @@
 This library accesses the following external resources:
 
-**Kremilly API:**
-- [api.kremilly.com](https://api.kremilly.com)
-- [paimon-scrape.vercel.app](https://paimon-scrape.vercel.app)
+**Scibun API:**
+- [addons.scibun.com](https://addons.scibun.com)
 
 This API provides additional functionality or data support for the library.
 
