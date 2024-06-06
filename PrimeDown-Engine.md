@@ -8,7 +8,7 @@ PrimeDown is a markdown rendering engine that injects JavaScript plugins into th
 The **PrimeDown** now offers support for this:
 
 > [!note]
-> The code file that renders the `readme{}` block. You can find the source code [here](https://github.com/Ravenlib/Paimon/blob/main/src/syntax/readme_block.rs#L26).
+> The code file that renders the `readme{}` block. You can find the source code [here](https://github.com/Scibun/Scimon/blob/main/src/syntax/readme_block.rs#L26).
 
 * Headers (h1, h2, h3, h4, h5, h6)
 * Links
@@ -30,7 +30,7 @@ The **PrimeDown** now offers support for this:
 ### Extras features
 
 > [!note]
-> The code responsible for the macro's extra functionalities. You can find the source code [here](https://github.com/Ravenlib/Paimon/blob/main/src/prime_down/pd_extras.rs).
+> The code responsible for the macro's extra functionalities. You can find the source code [here](https://github.com/Scibun/Scimon/blob/main/src/prime_down/pd_extras.rs).
 
 * [QRCode](#qrcode)
 * [Gist Embed](#gist)
@@ -86,7 +86,7 @@ The **PrimeDown** now offers support for this:
 To generate a QR Code, you need this:
 
 ```markdown
-[!paimon qrcode data="https://www.example.com", size=300]
+[!extra qrcode data="https://www.example.com", size=300]
 ```
 
 > [!note]
@@ -97,7 +97,7 @@ To generate a QR Code, you need this:
 To added a Gist embed, you need this:
 
 ```markdown
-[!paimon gist data="https://gist.github.com/kremilly/62ffe4841571d13bdbf099fd24264431"]
+[!extra gist data="https://gist.github.com/kremilly/62ffe4841571d13bdbf099fd24264431"]
 ```
 
 > [!note]
@@ -107,6 +107,6 @@ To added a Gist embed, you need this:
 
 | System  | Location                                                           |
 | ------- | ------------------------------------------------------------------ |
-| Linux   | `home/<YOUR_USERNAME>/.config/Paimon/readme`                       |
-| MacOS   | `/Users/<YOUR_USERNAME>/Library/Application Support/Paimon/readme` |
-| Windows | `C:\Users\<YOUR_USERNAME>\AppData\Roaming\Paimon\readme`           |
+| Linux   | `home/<YOUR_USERNAME>/.config/scimon/readme`                       |
+| MacOS   | `/Users/<YOUR_USERNAME>/Library/Application Support/scimon/readme` |
+| Windows | `C:\Users\<YOUR_USERNAME>\AppData\Roaming\scimon\readme`           |
