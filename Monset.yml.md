@@ -10,7 +10,7 @@ ui:
 render_markdown:
   output_path: '{app_path}' # String (default: '{app_path}')
   overwrite: true # Boolean (valid values: 'true' or 'false'; default: 'true')
-  mode: 'scibun' # String (valid values: 'scibun' and 'pure'; default: 'scibun')
+  mode: 'monset' # String (valid values: 'monset' and 'pure'; default: 'monset')
   minify_html: true # Boolean (valid values: 'true' or 'false'; default: 'true')
   minify_extra_plugins: true # Boolean (valid values: 'true' or 'false'; default: 'true')
 
