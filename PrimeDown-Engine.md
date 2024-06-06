@@ -8,7 +8,7 @@ PrimeDown is a markdown rendering engine that injects JavaScript plugins into th
 The **PrimeDown** now offers support for this:
 
 > [!note]
-> The code file that renders the `readme{}` block. You can find the source code [here](https://github.com/Scibun/Scimon/blob/main/src/syntax/readme_block.rs#L26).
+> The code file that renders the `readme{}` block. You can find the source code [here](https://github.com/Scibun/Scimon/blob/main/src/syntax/readme_block.rs).
 
 * Headers (h1, h2, h3, h4, h5, h6)
 * Links
