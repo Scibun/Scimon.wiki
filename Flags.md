@@ -1,4 +1,4 @@
-Paimon is a command-line tool for downloading PDFs. Here are the available options:
+Monset is a command-line tool for downloading PDFs. Here are the available options:
 
 ## Usage
 
