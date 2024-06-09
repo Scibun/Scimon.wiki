@@ -12,7 +12,7 @@ This API provides additional functionality or data support for the library.
 
 This domain provides download of wiki pages and documents.
 
-**Pastebin:**
-- [pastebin.com](https://pastebin.com)
+**GitHub:**
+- [raw.githubusercontent.com](https://raw.githubusercontent.com)
 
 This domain is necessary to download the configuration files.
