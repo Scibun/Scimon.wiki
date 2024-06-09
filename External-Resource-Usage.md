@@ -1,7 +1,8 @@
 This library accesses the following external resources:
 
-**Scibun API:**
+**Scibun:**
 - [addons.scibun.com](https://addons.scibun.com)
+- [template.scibun.com](https://template.scibun.com)
 
 This API provides additional functionality or data support for the library.
 
