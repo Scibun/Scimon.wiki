@@ -76,9 +76,6 @@ The **PrimeDown** now offers support for this:
 > [!note]
 > Markdown flags alerts (!note, !important, !warning...) still not supported
 
-> [!important]
-> ***Never modify*** the files inside `static/` folder
-
 ## How to use Extras features
 
 ### QRCode
