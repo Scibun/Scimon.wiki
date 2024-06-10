@@ -18,6 +18,6 @@ Save this file in location:
 
 | System  | Location                                                           |
 | ------- | ------------------------------------------------------------------ |
-| Linux   | `home/<YOUR_USERNAME>/.config/Paimon/paimon.yml`                       |
-| MacOS   | `/Users/<YOUR_USERNAME>/Library/Application Support/Paimon/paimon.yml` |
-| Windows | `C:\Users\<YOUR_USERNAME>\AppData\Roaming\Paimon\paimon.yml`           |
+| Linux   | `home/<YOUR_USERNAME>/.config/scimon/scimon.yml`                       |
+| MacOS   | `/Users/<YOUR_USERNAME>/Library/Application Support/scimon/scimon.yml` |
+| Windows | `C:\Users\<YOUR_USERNAME>\AppData\Roaming\scimon\scimon.yml`           |
