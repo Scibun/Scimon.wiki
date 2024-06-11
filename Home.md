@@ -22,7 +22,7 @@ Addons:
 
 Internal:
 
-* [Scibun.yml](https://github.com/Scibun/Scimon/wiki/Scimon.yml)
+* [Scimon.yml](https://github.com/Scibun/Scimon/wiki/Scimon.yml)
 * [PrimeDown Engine](https://github.com/Scimon/Scibun/wiki/PrimeDown-Engine)
 * [Setting's](https://github.com/Scibun/Scimon/wiki/Settings)
 
